@@ -1,4 +1,4 @@
-### Housekeeping
+###  Save Docker images after installing python package
 
 After running a Docker image with Panda(pd), matplotlib(plt) and seasborn(sns) installed, how do I retain them in Docker without running `pip install pandas matplotlib seaborn` everytime?
 

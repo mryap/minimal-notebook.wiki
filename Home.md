@@ -16,9 +16,10 @@ https://towardsdatascience.com/version-control-with-jupyter-notebooks-f096f4d703
 
 [:8888](http://192.168.99.100:8888/)
 
-# Your Other Notes
+### Your Other Notes
 
 https://app.simplenote.com/
 
-# Data Sci
+### Binder
+
 https://github.com/binder-examples/r

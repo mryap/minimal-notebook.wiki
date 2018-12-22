@@ -1,5 +1,5 @@
 ### 22-12-2018
-- [ ] To test version control process with juptyer-notebook in Docker environment
+- [x] To test version control process with juptyer-notebook in Docker environment
 
 #### Docker
 

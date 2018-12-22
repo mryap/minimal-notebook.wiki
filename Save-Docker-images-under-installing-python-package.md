@@ -11,8 +11,14 @@ After running a Docker image with Panda(pd), matplotlib(plt) and seasborn(sns) i
 2. Next, use container id to commit the changes with a name `pd-plt-sns` so you don't need to remember the hexadecimal image number!
 3. Run the `docker images` command to see the new image, `pd-plt-sns` listed.
 
-### References
+### How to remove <none> images after building
+
+`docker rmi $(docker images --filter “dangling=true” -q --no-trunc)`
+
+#### References
 
 https://www.linode.com/docs/applications/containers/create-tag-and-upload-your-own-docker-image/
 
 https://stackoverflow.com/a/19586627/6087933
+
+https://forums.docker.com/t/how-to-remove-none-images-after-building/7050/6

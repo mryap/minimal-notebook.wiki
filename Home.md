@@ -7,9 +7,18 @@ http://timstaley.co.uk/posts/making-git-and-jupyter-notebooks-play-nice/
 
 https://towardsdatascience.com/version-control-with-jupyter-notebooks-f096f4d7035a
 
-### To Do
+### 192.168.99.100
 
-- [ ] 
-- [ ]
-- [ ]
+[:8787 rstudio](http://192.168.99.100:8787) version 1.1.463
+ - https://www.rocker-project.org/
 
+[:8888 JupyterLab](http://192.168.99.100:8888/lab?)
+
+[:8888](http://192.168.99.100:8888/)
+
+# Your Other Notes
+
+https://app.simplenote.com/
+
+# Data Sci
+https://github.com/binder-examples/r

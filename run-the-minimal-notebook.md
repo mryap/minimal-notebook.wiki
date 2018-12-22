@@ -9,6 +9,8 @@
 
 `/c/Users/mryapss/notebooks`
 
+### First Time
+
 To run the minimal-notebook that only has Python and Jupyter installed. Enter the command below:
 
 `docker run jupyter/minimal-notebook`

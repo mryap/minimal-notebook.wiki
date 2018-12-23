@@ -1,4 +1,4 @@
-Welcome to the minimal-notebook wiki!
+
 ### Resources
 
 http://timstaley.co.uk/posts/making-git-and-jupyter-notebooks-play-nice/

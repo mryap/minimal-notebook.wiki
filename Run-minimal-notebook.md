@@ -1,9 +1,16 @@
+### 01/01/2019
+
+Motivation: Load and view insights-in-customer-attrition-25-04-2017.ipynb (R) 
+
+Outcome: No R kernel available
+
 ### 22-12-2018
 - [x] To test version control process with juptyer-notebook in Docker environment
 
 #### Docker
 
-`docker run -p 8888:8888 -v ~/notebooks:/home/jovyan jupyter/minimal-notebook`
+- Run `docker run -p 8888:8888 -v ~/notebooks:/home/jovyan jupyter/minimal-notebook`
+- Go to http://192.168.99.100:8888
 
 #### On My PC
 

@@ -1,0 +1,1 @@
+- Make every Jupyter notebook accessible via Powerpoint for showcase
